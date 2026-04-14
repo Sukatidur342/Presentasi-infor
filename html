@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentasi Jam Pintar Sholat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            background-color: #f0f9ff;
+            display: grid;
+            gap: 40px;
+            grid-template-columns: 1fr;
+            margin: 0;
+            padding: 40px 0;
+            place-items: center;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: #ffffff;
+            color: #1e293b;
+            display: flex;
+            flex-direction: column;
+            padding: 60px;
+            position: relative;
+            overflow: hidden;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            border: 8px solid #bae6fd;
+        }
+
+        /* Dekorasi Lingkaran Berwarna */
+        .slide-container::before {
+            content: '';
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 300px;
+            height: 300px;
+            background: #e0f2fe;
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .slide-container > * { position: relative; z-index: 1; }
+
+        h1 { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            font-size: 90px; 
+            font-weight: 800; 
+            color: #0369a1; 
+            line-height: 1.1;
+            margin: 0;
+        }
+        
+        .slide-title { 
+            font-size: 50px; 
+            font-weight: 800; 
+            color: #0c4a6e; 
+            margin-bottom: 30px; 
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .slide-title i { color: #38bdf8; }
+
+        .content-area { flex-grow: 1; display: flex; flex-direction: column; justify-content: center; }
+
+        .two-column { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; width: 100%; }
+        
+        .box { 
+            background: #f8fafc; 
+            border: 3px solid #e2e8f0; 
+            padding: 30px; 
+            border-radius: 24px; 
+            transition: transform 0.3s;
+        }
+        .box:hover { transform: translateY(-5px); border-color: #7dd3fc; }
+
+        h3 { font-size: 32px; color: #0284c7; margin-top: 0; margin-bottom: 15px; }
+        p, li { font-size: 26px; color: #475569; line-height: 1.5; }
+
+        .icon-large { font-size: 60px; color: #0ea5e9; margin-bottom: 20px; }
+
+        .card-container { display: flex; gap: 20px; }
+        .card { 
+            flex: 1; 
+            background: #f0f9ff; 
+            padding: 30px; 
+            border-radius: 24px; 
+            text-align: center;
+            border-bottom: 8px solid #38bdf8;
+        }
+
+        .big-number { font-size: 120px; font-weight: 800; color: #0284c7; }
+
+        .mascot {
+            position: absolute;
+            bottom: 40px;
+            right: 60px;
+            font-size: 100px;
+        }
+
+        table { width: 100%; border-radius: 20px; overflow: hidden; border-collapse: collapse; }
+        th { background: #0ea5e9; color: white; padding: 20px; font-size: 28px; }
+        td { background: #f8fafc; padding: 20px; font-size: 24px; border-bottom: 2px solid #e2e8f0; text-align: center; }
+
+        .footer {
+            position: absolute;
+            bottom: 30px;
+            left: 60px;
+            font-weight: 600;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Slide 1: Judul -->
+<div class="slide-container">
+    <div style="text-align: center; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+        <h1>Jam Pintar<br>Sahabat Ibadah! 🕒</h1>
+        <p style="font-size: 32px; color: #64748b; margin-top: 20px;">Membuat alarm otomatis agar kita tidak telat sholat</p>
+    </div>
+    <div class="mascot">🤖</div>
+</div>
+
+<!-- Slide 2: Apa itu? -->
+<div class="slide-container">
+    <h2 class="slide-title"><i class="fa-solid fa-star"></i> Kenalan sama Proyek Ini</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div class="box">
+                <h3>Apa fungsinya?</h3>
+                <p>Alat ini seperti robot pengingat yang akan menyanyi (bunyi alarm) saat tiba waktunya sholat.</p>
+            </div>
+            <div class="box">
+                <h3>Kenapa keren?</h3>
+                <p>Kita tidak perlu melihat jam terus-terusan. Robot ini yang akan memberitahu kita!</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 3: Bahan-bahan -->
+<div class="slide-container">
+    <h2 class="slide-title"><i class="fa-solid fa-toolbox"></i> Bahan Rahasia Robot</h2>
+    <div class="content-area">
+        <div class="card-container">
+            <div class="card">
+                <div class="icon-large">🧠</div>
+                <h3>Otak Robot</h3>
+                <p>Arduino yang mengatur semua perintah.</p>
+            </div>
+            <div class="card">
+                <div class="icon-large">📺</div>
+                <h3>Layar Ajaib</h3>
+                <p>LCD untuk menuliskan jam dan nama sholat.</p>
+            </div>
+            <div class="card">
+                <div class="icon-large">📣</div>
+                <h3>Mulut Robot</h3>
+                <p>Buzzer yang akan bunyi "Beep! Beep!"</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 4: Cara Jam Berjalan -->
+<div class="slide-container">
+    <h2 class="slide-title"><i class="fa-solid fa-clock"></i> Bagaimana Jam Berputar?</h2>
+    <div class="content-area">
+        <div class="two-column" style="align-items: center;">
+            <div class="big-number">1000</div>
+            <div>
+                <h3>Hitungan Cepat</h3>
+                <p>Setiap robot berhitung sampai 1000, tandanya 1 detik sudah lewat.</p>
+                <p>Robot ini hebat! Dia bisa berhitung sambil tetap mengecek apakah ada pesan baru dari kita.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 5: Daftar Sholat -->
+<div class="slide-container">
+    <h2 class="slide-title"><i class="fa-solid fa-list-check"></i> Jadwal Tugas Robot</h2>
+    <div class="content-area">
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama Sholat</th>
+                    <th>Jam</th>
+                    <th>Menit</th>
+                    <th>Suasana</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Subuh 🌅</td><td>04</td><td>30</td><td>Masih Gelap</td></tr>
+                <tr><td>Dhuha ☀️</td><td>09</td><td>00</td><td>Matahari Naik</td></tr>
+                <tr><td>Dzuhur 🌤️</td><td>12</td><td>00</td><td>Siang Hari</td></tr>
+                <tr><td>Ashar 🌥️</td><td>15</td><td>15</td><td>Sore Seru</td></tr>
+                <tr><td>Maghrib 🌇</td><td>18</td><td>00</td><td>Langit Jingga</td></tr>
+                <tr><td>Isya 🌙</td><td>19</td><td>15</td><td>Waktunya Istirahat</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Slide 6: Cara Kerja Alarm -->
+<div class="slide-container">
+    <h2 class="slide-title"><i class="fa-solid fa-bell"></i> Waktunya Berbunyi!</h2>
+    <div class="content-area">
+        <div class="box" style="border-left: 15px solid #0ea5e9;">
+            <p><strong>Step 1:</strong> Robot mencocokkan jam miliknya dengan daftar sholat.</p>
+            <p><strong>Step 2:</strong> Jika "Klop" atau sama, robot langsung berteriak lewat Buzzer.</p>
+            <p><strong>Step 3:</strong> Bunyinya "Beep... Beep..." selama 30 detik biar kita bangun!</p>
+            <p><strong>Step 4:</strong> Setelah beres, robot mencatat "Sudah Bunyi" supaya tidak berisik lagi.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 7: Ganti Jam -->
+<div class="slide-container">
+    <h2 class="slide-title"><i class="fa-solid fa-keyboard"></i> Bisakah Kita Mengatur Jamnya?</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <img src="https://api.dicebear.com/7.x/bottts/svg?seed=fluffy" style="width: 300px;">
+            </div>
+            <div class="box">
+                <h3>Bisa Banget!</h3>
+                <p>Kita tinggal ketik perintah di komputer, misalnya <strong>SET 12 00</strong>.</p>
+                <p>Robot akan langsung mengerti dan mengubah jamnya jadi jam 12 siang tepat!</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 8: Penutup -->
+<div class="slide-container">
+    <div style="text-align: center; margin-top: 100px;">
+        <h2 style="font-size: 80px; color: #0284c7;">Hebat, kan?</h2>
+        <p style="font-size: 40px; margin-top: 40px;">Yuk, mulai sholat tepat waktu bersama Robot Pintar!</p>
+        <div style="font-size: 150px; margin-top: 50px;">🙏✨</div>
+    </div>
+    <div class="footer">Tugas Informatika - [Nama Kamu]</div>
+</div>
+
+</body>
+</html>
